@@ -1,2 +1,3 @@
-# novara
-NOVARA storefront and backend backup
+# NOVARA
+
+Backup repository for the NOVARA storefront and backend project.
