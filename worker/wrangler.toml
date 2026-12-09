@@ -1,0 +1,16 @@
+name = "novara-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-09"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "novara-db"
+database_id = "REPLACE_WITH_D1_ID"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "novara-images"
+
+[triggers]
+crons = ["*/5 * * * *"]
